@@ -126,6 +126,12 @@ Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integr
 
 <img src="capturas/app/00_emulador.png" width="380">
 
+| | | |
+|:-:|:-:|:-:|
+| <img src="capturas/app/01_inicio_unirse_a_la_sala.png" width="230"><br>Inicio unirse a la sala | <img src="capturas/app/02_permiso_en_contexto.png" width="230"><br>Permiso en contexto | <img src="capturas/app/03_tabla_esperando_la_primera_carta.png" width="230"><br>Tabla esperando la primera carta |
+| <img src="capturas/app/04_cartas_por_push.png" width="230"><br>Cartas por push | <img src="capturas/app/05_hueco_sincronizado_y_casi.png" width="230"><br>Hueco sincronizado y casi | <img src="capturas/app/06_loteria_ganada.png" width="230"><br>Loteria ganada |
+| <img src="capturas/app/07_pantalla_del_cantor.png" width="230"><br>Pantalla del cantor | <img src="capturas/app/08_sin_permiso_juega_igual.png" width="230"><br>Sin permiso juega igual |   |
+
 **La prueba de integraci&oacute;n ejecutada desde el cmd**
 
 ![Prueba de integraci&oacute;n en el cmd](capturas/app/prueba_integracion_cmd.png)
