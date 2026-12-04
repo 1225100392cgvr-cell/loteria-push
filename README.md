@@ -120,6 +120,16 @@ Sala y aviso de "sin push", botón ¡LOTERÍA! apagado hasta completar un patró
 En la prueba de integración el cantor y Firebase se simulan con los mismos dobles de las pruebas (`ApiFalsa` y `PuertoPushFalso`) para poder "recibir" pushes en el emulador: cartas en orden, un hueco que se sincroniza con el servidor, el aviso "¡Casi!" y la Lotería validada.
 
 <!-- APP_INICIO -->
+Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integraci&oacute;n `integration_test/capturas_test.dart`, que recorre la app y toma una foto de cada pantalla).
+
+**La app abierta en el emulador**
+
+<img src="capturas/app/00_emulador.png" width="380">
+
+**La prueba de integraci&oacute;n ejecutada desde el cmd**
+
+![Prueba de integraci&oacute;n en el cmd](capturas/app/prueba_integracion_cmd.png)
+
 <!-- APP_FIN -->
 
 ---
