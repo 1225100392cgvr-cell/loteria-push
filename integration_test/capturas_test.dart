@@ -93,6 +93,8 @@ void main() {
 
     api.reclamoGana = true;
     await cantaYLlega(real(7, 4));
+    await tester.ensureVisible(find.text('¡LOTERÍA!'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('¡LOTERÍA!'));
     await foto('06_loteria_ganada');
 
