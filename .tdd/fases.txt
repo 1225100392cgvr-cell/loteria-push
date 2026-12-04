@@ -1,0 +1,5 @@
+1|test/evento_lineas_test.dart|lib/dominio/evento.dart;lib/dominio/lineas.dart
+2|test/partida_test.dart|lib/dominio/partida.dart
+3|test/controlador_test.dart|lib/dominio/controlador.dart
+4|test/pantalla_test.dart|lib/presentacion/vms.dart
+5|*|

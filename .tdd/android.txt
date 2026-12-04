@@ -1,0 +1,3 @@
+permiso android.permission.INTERNET
+cleartext
+minsdk 23
