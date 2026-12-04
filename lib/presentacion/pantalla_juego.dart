@@ -22,7 +22,11 @@ class PantallaJuego extends StatelessWidget {
             backgroundColor: Colors.deepOrange.shade100,
             actions: [IconButton(tooltip: 'Salir', icon: const Icon(Icons.logout), onPressed: vm.salir)],
           ),
-          body: ListView(padding: const EdgeInsets.all(12), children: [
+          // SingleChildScrollView + Column: todo se construye aunque no quepa en pantalla
+          // (con ListView el botón quedaba sin construir fuera de la vista).
+          body: SingleChildScrollView(
+            padding: const EdgeInsets.all(12),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             if (!vm.avisosActivos)
               const Card(
                 child: Padding(
@@ -67,7 +71,7 @@ class PantallaJuego extends StatelessWidget {
                   padding: const EdgeInsets.only(top: 8),
                   child: Text(vm.controlador.ultimoError!,
                       style: const TextStyle(color: Colors.red), textAlign: TextAlign.center)),
-          ]),
+          ])),
         );
       },
     );
